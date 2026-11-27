@@ -1,21 +1,61 @@
 # Maksym Voitenko
 
-Systems integrator and business analyst based in Kyiv. I build web applications and the infrastructure they run on.
+Systems integrator based in Kyiv. I build web applications and the infrastructure they run on.
 
-My background is infrastructure: networks, servers, video surveillance, access control. Over the last year I've mostly built web systems for real businesses: a company website with its own CRM, internal tools for an IT support team,
-a household billing app. Usually I take a project from start to finish. I find out how people actually work, design the data model and the screens,
-write the code, deploy it and keep it running.
+My background is infrastructure: networks, servers, video surveillance, access control. Over the last year I've mostly built web systems: a company website with its own CRM, internal tools for an IT support team, a household billing app. Usually I take a project from start to finish. I find out how people actually work, design the data model and the screens, write the code, deploy it and keep it running.
 
 ### Selected projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[Aiveris](https://github.com/maksym-automation/aiveris-workspace)** | Website and internal CRM for an engineering company: requests, clients, jobs, money, Telegram bot. [Live site](https://aiveris.pp.ua) | Next.js · TypeScript · Payload CMS · Docker |
-| **[FixHub](https://github.com/maksym-automation/fixhub-suite)** | Three internal tools for an IT support team: inventory with a catalogue and cart, knowledge base, report generator. In production since early 2026 | Python · Flask · SQLite · JavaScript |
-| **[Bills](https://github.com/maksym-automation/household-bills)** | Collects utility bills, checks every charge against tariffs and meter readings, prepares payments | Python · Starlette · SQLite · PWA |
-| **[Home server](https://github.com/maksym-automation/home-server)** | Smart home, monitoring dashboard and verified backups, run like a small production environment | Docker · Home Assistant · MQTT · Python |
-| **[Project board](https://github.com/maksym-automation/project-portfolio-board)** | Internal tool for an IT department: project board, weekly review, map of systems, generated reports | Python · Flask · SQLAlchemy · SQLite |
-| **[Designer portfolio](https://github.com/maksym-automation/designer-portfolio-showcase)** | Portfolio website with its own admin panel for a designer | Python · Flask · Jinja2 · SQLite · Docker |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/aiveris-workspace"><img src="assets/aiveris.png" alt="Aiveris" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/aiveris-workspace">Aiveris</a></h3>
+<p>Website and internal CRM for an engineering company: requests, clients, jobs, money, Telegram bot.</p>
+<p><sub>Next.js · TypeScript · Payload CMS · Docker</sub></p>
+<p><a href="https://github.com/maksym-automation/aiveris-workspace"><b>Details →</b></a> · <a href="https://aiveris.pp.ua">Live site</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/fixhub-suite"><img src="assets/fixhub.png" alt="FixHub" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/fixhub-suite">FixHub</a></h3>
+<p>Three internal tools for an IT support team: inventory, knowledge base, report generator. In production since early 2026.</p>
+<p><sub>Python · Flask · SQLite · JavaScript</sub></p>
+<p><a href="https://github.com/maksym-automation/fixhub-suite"><b>Details →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/household-bills"><img src="assets/bills.png" alt="Bills" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/household-bills">Bills</a></h3>
+<p>Collects utility bills and checks every charge against tariffs and meter readings before paying.</p>
+<p><sub>Python · Starlette · SQLite · PWA</sub></p>
+<p><a href="https://github.com/maksym-automation/household-bills"><b>Details →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/home-server"><img src="assets/home-server.png" alt="Home server" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/home-server">Home server</a></h3>
+<p>Smart home, monitoring dashboard and verified backups, run like a small production environment.</p>
+<p><sub>Docker · Home Assistant · MQTT · Python</sub></p>
+<p><a href="https://github.com/maksym-automation/home-server"><b>Details →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/project-portfolio-board"><img src="assets/project-board.png" alt="Project board" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/project-portfolio-board">Project board</a></h3>
+<p>Internal tool for an IT department: project board, weekly review, map of systems, generated reports.</p>
+<p><sub>Python · Flask · SQLAlchemy · SQLite</sub></p>
+<p><a href="https://github.com/maksym-automation/project-portfolio-board"><b>Details →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/designer-portfolio-showcase"><img src="assets/designer-portfolio.png" alt="Designer portfolio" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/designer-portfolio-showcase">Designer portfolio</a></h3>
+<p>Portfolio website for a designer, with its own admin panel for projects and sliders.</p>
+<p><sub>Python · Flask · Jinja2 · SQLite · Docker</sub></p>
+<p><a href="https://github.com/maksym-automation/designer-portfolio-showcase"><b>Details →</b></a></p>
+</td>
+</tr>
+</table>
 
 Client code is private. Each link above leads to an overview with screenshots and architecture. I can show the code itself in a call.
 
