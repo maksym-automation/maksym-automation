@@ -1,5 +1,7 @@
 # Maksym Voitenko
 
+**English** · [Українська](https://github.com/maksym-automation/maksym-automation/blob/main/README.uk.md)
+
 Systems integrator based in Kyiv. I build web applications and the infrastructure they run on.
 
 My background is infrastructure: networks, servers, video surveillance, access control. Over the last year I've mostly built web systems: a company website with its own CRM, internal tools for an IT support team, a household billing app. Usually I take a project from start to finish. I find out how people actually work, design the data model and the screens, write the code, deploy it and keep it running.
@@ -7,6 +9,22 @@ My background is infrastructure: networks, servers, video surveillance, access c
 ### Selected projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/shared-shopping-list"><img src="assets/shopping.png" alt="Shared shopping list" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/shared-shopping-list">Shopping list</a></h3>
+<p>A shared list for two with a 3D basket: what to buy, which brand to take. Works offline.</p>
+<p><sub>JavaScript · three.js · Python · SQLite · PWA</sub></p>
+<p><a href="https://github.com/maksym-automation/shared-shopping-list"><b>Details →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/maksym-automation/gym-showcase"><img src="assets/gym.png" alt="Gym" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/gym-showcase">Gym</a></h3>
+<p>Workout companion with a 3D figure that shows the technique and which muscles work. Works offline.</p>
+<p><sub>JavaScript · three.js · Python · SQLite · PWA</sub></p>
+<p><a href="https://github.com/maksym-automation/gym-showcase"><b>Details →</b></a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/maksym-automation/aiveris-workspace"><img src="assets/aiveris.png" alt="Aiveris" width="100%"></a>
@@ -34,8 +52,8 @@ My background is infrastructure: networks, servers, video surveillance, access c
 <td width="50%" valign="top">
 <a href="https://github.com/maksym-automation/home-server"><img src="assets/home-server.png" alt="Home server" width="100%"></a>
 <h3><a href="https://github.com/maksym-automation/home-server">Home server</a></h3>
-<p>Smart home, monitoring dashboard and verified backups, run like a small production environment.</p>
-<p><sub>Docker · Home Assistant · MQTT · Python</sub></p>
+<p>Smart home, a 3D dashboard of the whole setup and verified backups, run like a small production environment.</p>
+<p><sub>Docker · Home Assistant · Python · three.js</sub></p>
 <p><a href="https://github.com/maksym-automation/home-server"><b>Details →</b></a></p>
 </td>
 </tr>
