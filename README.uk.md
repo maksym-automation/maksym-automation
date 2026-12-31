@@ -36,7 +36,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/maksym-automation/fixhub-suite/blob/main/README.uk.md"><img src="assets/fixhub.png" alt="FixHub" width="100%"></a>
 <h3><a href="https://github.com/maksym-automation/fixhub-suite/blob/main/README.uk.md">FixHub</a></h3>
-<p>Три внутрішні інструменти для ІТ-підтримки: облік техніки, база знань, генератор звітів. У роботі з початку 2026 року.</p>
+<p>Три внутрішні інструменти для ІТ-підтримки: облік техніки, база знань, генератор звітів.</p>
 <p><sub>Python · Flask · SQLite · JavaScript</sub></p>
 <p><a href="https://github.com/maksym-automation/fixhub-suite/blob/main/README.uk.md"><b>Докладніше →</b></a></p>
 </td>

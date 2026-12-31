@@ -36,7 +36,7 @@ My background is infrastructure: networks, servers, video surveillance, access c
 <td width="50%" valign="top">
 <a href="https://github.com/maksym-automation/fixhub-suite"><img src="assets/fixhub.png" alt="FixHub" width="100%"></a>
 <h3><a href="https://github.com/maksym-automation/fixhub-suite">FixHub</a></h3>
-<p>Three internal tools for an IT support team: inventory, knowledge base, report generator. In production since early 2026.</p>
+<p>Three internal tools for an IT support team: inventory, knowledge base, report generator.</p>
 <p><sub>Python · Flask · SQLite · JavaScript</sub></p>
 <p><a href="https://github.com/maksym-automation/fixhub-suite"><b>Details →</b></a></p>
 </td>
