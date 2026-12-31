@@ -18,36 +18,36 @@
 <p><a href="https://github.com/maksym-automation/shared-shopping-list/blob/main/README.uk.md"><b>Докладніше →</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/maksym-automation/gym-showcase"><img src="assets/gym.png" alt="Gym" width="100%"></a>
-<h3><a href="https://github.com/maksym-automation/gym-showcase">Gym</a></h3>
+<a href="https://github.com/maksym-automation/gym-showcase/blob/main/README.uk.md"><img src="assets/gym.png" alt="Gym" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/gym-showcase/blob/main/README.uk.md">Gym</a></h3>
 <p>Помічник у тренуваннях із 3D-фігурою, яка показує техніку й м'язи, що працюють. Працює без зв'язку.</p>
 <p><sub>JavaScript · three.js · Python · SQLite · PWA</sub></p>
-<p><a href="https://github.com/maksym-automation/gym-showcase"><b>Докладніше →</b></a></p>
+<p><a href="https://github.com/maksym-automation/gym-showcase/blob/main/README.uk.md"><b>Докладніше →</b></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/maksym-automation/aiveris-workspace"><img src="assets/aiveris.png" alt="Aiveris" width="100%"></a>
-<h3><a href="https://github.com/maksym-automation/aiveris-workspace">Aiveris</a></h3>
+<a href="https://github.com/maksym-automation/aiveris-workspace/blob/main/README.uk.md"><img src="assets/aiveris.png" alt="Aiveris" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/aiveris-workspace/blob/main/README.uk.md">Aiveris</a></h3>
 <p>Сайт і внутрішня CRM інженерної компанії: заявки, клієнти, роботи, гроші, Telegram-бот.</p>
 <p><sub>Next.js · TypeScript · Payload CMS · Docker</sub></p>
-<p><a href="https://github.com/maksym-automation/aiveris-workspace"><b>Докладніше →</b></a> · <a href="https://aiveris.pp.ua">Сайт</a></p>
+<p><a href="https://github.com/maksym-automation/aiveris-workspace/blob/main/README.uk.md"><b>Докладніше →</b></a> · <a href="https://aiveris.pp.ua">Сайт</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/maksym-automation/fixhub-suite"><img src="assets/fixhub.png" alt="FixHub" width="100%"></a>
-<h3><a href="https://github.com/maksym-automation/fixhub-suite">FixHub</a></h3>
+<a href="https://github.com/maksym-automation/fixhub-suite/blob/main/README.uk.md"><img src="assets/fixhub.png" alt="FixHub" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/fixhub-suite/blob/main/README.uk.md">FixHub</a></h3>
 <p>Три внутрішні інструменти для ІТ-підтримки: облік техніки, база знань, генератор звітів. У роботі з початку 2026 року.</p>
 <p><sub>Python · Flask · SQLite · JavaScript</sub></p>
-<p><a href="https://github.com/maksym-automation/fixhub-suite"><b>Докладніше →</b></a></p>
+<p><a href="https://github.com/maksym-automation/fixhub-suite/blob/main/README.uk.md"><b>Докладніше →</b></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/maksym-automation/household-bills"><img src="assets/bills.png" alt="Bills" width="100%"></a>
-<h3><a href="https://github.com/maksym-automation/household-bills">Bills</a></h3>
+<a href="https://github.com/maksym-automation/household-bills/blob/main/README.uk.md"><img src="assets/bills.png" alt="Bills" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/household-bills/blob/main/README.uk.md">Bills</a></h3>
 <p>Збирає комунальні рахунки й до оплати звіряє кожне нарахування з тарифами та показниками лічильників.</p>
 <p><sub>Python · Starlette · SQLite · PWA</sub></p>
-<p><a href="https://github.com/maksym-automation/household-bills"><b>Докладніше →</b></a></p>
+<p><a href="https://github.com/maksym-automation/household-bills/blob/main/README.uk.md"><b>Докладніше →</b></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/maksym-automation/home-server/blob/main/README.uk.md"><img src="assets/home-server.png" alt="Home server" width="100%"></a>
@@ -59,18 +59,18 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/maksym-automation/project-portfolio-board"><img src="assets/project-board.png" alt="Project board" width="100%"></a>
-<h3><a href="https://github.com/maksym-automation/project-portfolio-board">Мапа проєктів</a></h3>
+<a href="https://github.com/maksym-automation/project-portfolio-board/blob/main/README.uk.md"><img src="assets/project-board.png" alt="Project board" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/project-portfolio-board/blob/main/README.uk.md">Мапа проєктів</a></h3>
 <p>Внутрішній інструмент ІТ-відділу: дошка проєктів, щотижневий огляд, мапа систем, готові звіти.</p>
 <p><sub>Python · Flask · SQLAlchemy · SQLite</sub></p>
-<p><a href="https://github.com/maksym-automation/project-portfolio-board"><b>Докладніше →</b></a></p>
+<p><a href="https://github.com/maksym-automation/project-portfolio-board/blob/main/README.uk.md"><b>Докладніше →</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/maksym-automation/designer-portfolio-showcase"><img src="assets/designer-portfolio.png" alt="Designer portfolio" width="100%"></a>
-<h3><a href="https://github.com/maksym-automation/designer-portfolio-showcase">Портфоліо дизайнера</a></h3>
+<a href="https://github.com/maksym-automation/designer-portfolio-showcase/blob/main/README.uk.md"><img src="assets/designer-portfolio.png" alt="Designer portfolio" width="100%"></a>
+<h3><a href="https://github.com/maksym-automation/designer-portfolio-showcase/blob/main/README.uk.md">Портфоліо дизайнера</a></h3>
 <p>Сайт-портфоліо дизайнера з власною адмінкою для проєктів і слайдерів.</p>
 <p><sub>Python · Flask · Jinja2 · SQLite · Docker</sub></p>
-<p><a href="https://github.com/maksym-automation/designer-portfolio-showcase"><b>Докладніше →</b></a></p>
+<p><a href="https://github.com/maksym-automation/designer-portfolio-showcase/blob/main/README.uk.md"><b>Докладніше →</b></a></p>
 </td>
 </tr>
 </table>
